@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For a positive integer $m$, let $\\tau(m)$ be the number of its positive divisors. For integers $n\\geq 1$ and $h\\geq 0$, write\n$$\nR(n,h)=\\frac{\\tau((n+h)!)}{\\tau(n!)}.\n$$",
+      "id": "ratio",
+      "lean_fragment": "let ratio (n h : ℕ) : ℝ :=\n    (ArithmeticFunction.sigma 0 (Nat.factorial (n + h)) : ℝ) /\n      (ArithmeticFunction.sigma 0 (Nat.factorial n) : ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The shifts $t_n$ are nonnegative integers, $t_1\\leq t_2\\leq\\cdots$",
+      "id": "monotone-shifts",
+      "lean_fragment": "∀ t : ℕ → ℕ, Monotone t →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$t_n\\to+\\infty$",
+      "id": "divergence",
+      "lean_fragment": "Filter.Tendsto t Filter.atTop Filter.atTop →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Here $\\log$ denotes the natural logarithm, and $\\lfloor x\\rfloor$ is the greatest integer at most $x$.\n\nThe shifts $t_n$ are nonnegative integers, $t_1\\leq t_2\\leq\\cdots$, and $t_n\\to+\\infty$. For every integer $n\\geq1$, require $t_n\\leq\\log n$.",
+      "id": "logarithmic-bound",
+      "lean_fragment": "(∀ n : ℕ, (t n : ℝ) ≤ Real.log (n : ℝ)) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For every sequence $(t_n)$ satisfying the assumptions below, are the values\n$$\nR(n,t_n),\\qquad n=1,2,\\ldots,\n$$\ndense in $(1,\\infty)$? Equivalently, for every such sequence and any real numbers $1<a<b$, must one of its ratios lie in $(a,b)$?",
+      "id": "density-in-open-ray",
+      "lean_fragment": "Set.Ioi (1 : ℝ) ⊆ closure (Set.range (fun n : ℕ => ratio n (t n)))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-deace0f00789dacc7ba8c8f29b5571099a6dd41d",
+  "reading": {
+    "en": {
+      "contribution": "The frozen Lean statement uses nondecreasing integer shifts to express the density question. Taking the natural number floor of a real shift or treating an integer shift as real preserves the relevant ratios. A proof would establish that every interior open interval contains a ratio for each admissible sequence. A disproof would identify a sequence and an interval it misses.",
+      "credit": "Paul Erdős and Ronald L. Graham posed the general density question. Estimates of Erdős, S. W. Graham, Aleksandar Ivić and Carl Pomerance give the lower limit of one. James Maynard proved the bounded prime cluster theorem and credits Terence Tao with an independent proof. Wouter van Doorn applied prime clusters to the upper limit of the factorial ratios. The Formal Conjectures authors gave the pinned real function formulation.",
+      "motivation": "The number of divisors can jump when a factorial first acquires a large prime factor. For shifts that grow no faster than the logarithm, one can find ratios close to one and ratios as large as desired. The question asks whether every interval between those extremes is reached for every admissible shift sequence.",
+      "statement": "For every sequence $(t_n)$ satisfying the assumptions below, are the values\n$$\nR(n,t_n),\\qquad n=1,2,\\ldots,\n$$\ndense in $(1,\\infty)$? Equivalently, for every such sequence and any real numbers $1<a<b$, must one of its ratios lie in $(a,b)$?",
+      "title": "Erdős Problem 420 (iii) — Density of factorial divisor ratios for nondecreasing shifts bounded by the logarithm"
+    },
+    "zh": {
+      "contribution": "冻结的 Lean 命题用非递减整数平移表述稠密性问题。实平移取自然数下整，或把整数平移嵌入实数，都保留对应的比值。证明将给出每条合格序列对所有内部开区间的命中。否证将给出一条合格序列及其漏掉的一个开区间。",
+      "credit": "Paul Erdős 与 Ronald L. Graham 提出一般稠密性问题。Erdős、S. W. Graham、Aleksandar Ivić 与 Carl Pomerance 的估计给出下极限一。James Maynard 证明有界跨度的素数簇定理，并记载 Terence Tao 的独立证明。Wouter van Doorn 将素数簇用于阶乘比值的上极限。Formal Conjectures 作者给出固定版本中的实函数表述。",
+      "motivation": "阶乘首次含有一个大素因子时，正约数个数可能突然增加。受对数上界约束的平移可以给出接近一的比值，也可以给出任意大的比值。第三问追问对每条合格平移序列，任意两个严格大于一的端点之间是否都有比值。",
+      "statement": "任取满足下列假设的数列 $(t_n)$，这些比值\n$$\nR(n,t_n),\\qquad n=1,2,\\ldots,\n$$\n是否在 $(1,\\infty)$ 中稠密？也就是说，对每个这样的数列及任意实数 $1<a<b$，是否至少有一个比值落在 $(a,b)$ 中？",
+      "title": "Erdős 问题 420（三）阶乘约数个数之比在不超过对数的非递减平移下的稠密性"
+    }
+  },
+  "repository": "lean4human/L4H-20261213-231043-40C9-FactorialDivisorRatiosDenseForMonotoneShifts",
+  "review_scope": {
+    "boundary_cases": "从下标一开始的序列可在零下标补零。Lean 中零下标的平移被对数上界强制为零，仅加入比值一。最终对数上界可经有限前缀补零化为逐点上界，开区间密度的真假在有限改动下保持。",
+    "correspondence": {
+      "conclusion": "大于一的实数全部属于比值取值集的闭包，等价于每个端点严格大于一的非空开区间至少包含一个比值。",
+      "correspondence": "固定上游 `Erdos420.erdos_420.parts.iii` 第 121 至 123 行以自然数下整将实函数用于比值。取自然数下整把该版本转换到冻结目标，反向逐项嵌入实数恢复取值与假设。",
+      "definitions": "原书 d 与题面 τ 都计数正约数。Lean 对分子、分母的阶乘各取零次约数和，再转为实数作除法。",
+      "hypotheses": "原问的非递减、趋于正无穷及对数上界分别对应 Monotone、Tendsto 和对所有自然数下标的实数不等式。",
+      "reviewer": "site-review-KBcGRybFqyO86XlfFozbKGZAfkwV_w5udKw1KQkeS6I",
+      "scope": "审核 420 第 iii 问的完整全称命题。固定对数下整是第二问对应的一个实例。1996 年估计和有界跨度素数簇给出两个端点的极限信息，任意内部开区间的命中构成第三问要求。",
+      "source_statement": "Erdős 与 Ronald L. Graham 的原书第 9 节印刷第 83 页（PDF 第 79 页），从 “More generally, is it true that” 开始的提问。稠密的区间沿用紧前一句的一到正无穷的开区间。"
+    },
+    "dependencies": "冻结 Lean 文件导入 Mathlib，使用阶乘、σ₀、自然对数、atTop 及实数闭包。匹配上游依赖其第 49 至 50 行的自然数下整定义和第 121 至 123 行的命题。",
+    "domains": "自然数下标与自然数平移用来计算阶乘，正约数计数经实数强制转换形成比值，稠密性在实数通常拓扑下判断。",
+    "nonvacuity": "自然对数下整在正下标上非负、非递减、发散且受自然对数逐点约束，补零后给出目标的合格序列。",
+    "preparer": "site-publication-deace0f00789dacc7ba8c8f29b5571099a6dd41d",
+    "reviewer": "site-review-KBcGRybFqyO86XlfFozbKGZAfkwV_w5udKw1KQkeS6I",
+    "source_sha256": "67a7578bc060c4f035cb6130e7087c70b61a53ea4aac4007b035b42bdee68f08",
+    "target_digest": "f8c74b60e898688513b6c1b88e3ccccf1ac074f9e922b335f4874e12f29f1109"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős",
+      "Ronald L. Graham"
+    ],
+    "locator": "Section 9, p. 83, the question beginning “More generally, is it true that”.",
+    "path": "README.md",
+    "prior_credit": "Paul Erdős and Ronald L. Graham asked the general density question. Estimates by Erdős, S. W. Graham, Ivić and Pomerance yield a lower limit of one. James Maynard proved the bounded-span prime cluster theorem and records Terence Tao’s independent proof. Wouter van Doorn observed that such clusters give an infinite upper limit for the ratios. The Formal Conjectures authors supplied the pinned real-function formulation of part three.",
+    "revision": "deace0f00789dacc7ba8c8f29b5571099a6dd41d",
+    "sha256": "67a7578bc060c4f035cb6130e7087c70b61a53ea4aac4007b035b42bdee68f08"
+  },
+  "source_digest": "67a7578bc060c4f035cb6130e7087c70b61a53ea4aac4007b035b42bdee68f08",
+  "sources": {
+    "README.md": {
+      "sha256": "67a7578bc060c4f035cb6130e7087c70b61a53ea4aac4007b035b42bdee68f08"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n(\n  let ratio (n h : ℕ) : ℝ :=\n    (ArithmeticFunction.sigma 0 (Nat.factorial (n + h)) : ℝ) /\n      (ArithmeticFunction.sigma 0 (Nat.factorial n) : ℝ)\n  ∀ t : ℕ → ℕ, Monotone t →\n    (∀ n : ℕ, (t n : ℝ) ≤ Real.log (n : ℝ)) →\n    Filter.Tendsto t Filter.atTop Filter.atTop →\n    Set.Ioi (1 : ℝ) ⊆ closure (Set.range (fun n : ℕ => ratio n (t n)))\n)\n)\n",
+    "state": "preparing",
+    "target_digest": "f8c74b60e898688513b6c1b88e3ccccf1ac074f9e922b335f4874e12f29f1109"
+  },
+  "target_id": "proposition"
+}
