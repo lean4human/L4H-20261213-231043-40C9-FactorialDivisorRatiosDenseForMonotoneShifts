@@ -15,15 +15,15 @@
       "state": "preparing",
       "target_digest": "f8c74b60e898688513b6c1b88e3ccccf1ac074f9e922b335f4874e12f29f1109",
       "source": {
-        "revision": "c158d2637104c26c4aded5bad178cc6630d7cb52",
+        "revision": "deace0f00789dacc7ba8c8f29b5571099a6dd41d",
         "path": "README.md",
-        "sha256": "284ffb6b089fc197df3800b1077572c77e10aa8e2617a3302ec2dc6bef984578",
+        "sha256": "67a7578bc060c4f035cb6130e7087c70b61a53ea4aac4007b035b42bdee68f08",
         "authors": [
           "Paul Erdős",
           "Ronald L. Graham"
         ],
         "locator": "Section 9, p. 83, the question beginning “More generally, is it true that”.",
-        "prior_credit": "Erdős and Ronald L. Graham asked the general question. Estimates of Erdős, S. W. Graham, Ivić and Pomerance and of Maynard give the lower and upper limits. The Formal Conjectures authors supplied the pinned real-function formulation."
+        "prior_credit": "Paul Erdős and Ronald L. Graham asked the general density question. Estimates by Erdős, S. W. Graham, Ivić and Pomerance yield a lower limit of one. James Maynard proved the bounded-span prime cluster theorem and records Terence Tao’s independent proof. Wouter van Doorn observed that such clusters give an infinite upper limit for the ratios. The Formal Conjectures authors supplied the pinned real-function formulation of part three."
       },
       "reading": {
         "en": {
