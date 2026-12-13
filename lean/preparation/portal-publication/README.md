@@ -29,3 +29,39 @@ The portal freezes the statement below and registers the exact [Lean target](../
     Here $\log$ denotes the natural logarithm, and $\lfloor x\rfloor$ is the greatest integer at most $x$.
     
     The shifts $t_n$ are nonnegative integers, $t_1\leq t_2\leq\cdots$, and $t_n\to+\infty$. For every integer $n\geq1$, require $t_n\leq\log n$.
+
+## Source attribution
+
+Authors: Paul Erdős, Ronald L. Graham
+
+Location: Section 9, p. 83, the question beginning “More generally, is it true that”.
+
+Erdős and Ronald L. Graham asked the general question. Estimates of Erdős, S. W. Graham, Ivić and Pomerance and of Maynard give the lower and upper limits. The Formal Conjectures authors supplied the pinned real-function formulation.
+
+Previous manuscript commit: `a5da7c425d31889f5321be148c1bd7f1198252be`
+
+## 中文题名
+
+Erdős 问题 420（三）阶乘约数个数之比在不超过对数的非递减平移下的稠密性
+
+## 中文题面
+
+任取满足下列假设的数列 $(t_n)$，这些比值
+$$
+R(n,t_n),\qquad n=1,2,\ldots,
+$$
+是否在 $(1,\infty)$ 中稠密？也就是说，对每个这样的数列及任意实数 $1<a<b$，是否至少有一个比值落在 $(a,b)$ 中？
+
+## 中文假设
+
+设 $\tau(m)$ 表示正整数 $m$ 的正约数个数。对整数 $n\geq 1$ 和 $h\geq 0$，记
+$$
+R(n,h)=\frac{\tau((n+h)!)}{\tau(n!)}.
+$$
+$\log$ 表示自然对数，$\lfloor x\rfloor$ 表示不超过 $x$ 的最大整数。
+
+平移量 $t_n$ 是非负整数，满足 $t_1\leq t_2\leq\cdots$ 且 $t_n\to+\infty$。对每个整数 $n\geq1$，要求 $t_n\leq\log n$。
+
+## 中文来源说明
+
+Paul Erdős 与 Ronald L. Graham，《Old and new problems and results in combinatorial number theory》（1980 年），第 9 节，第 83 页，以“More generally, is it true that”开头的推广问题。
