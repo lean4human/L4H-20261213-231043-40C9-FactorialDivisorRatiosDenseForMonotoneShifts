@@ -28,9 +28,9 @@ Authors: Paul Erdős, Ronald L. Graham
 
 Location: Section 9, p. 83, the question beginning “More generally, is it true that”.
 
-Erdős and Ronald L. Graham asked the general question. Estimates of Erdős, S. W. Graham, Ivić and Pomerance and of Maynard give the lower and upper limits. The Formal Conjectures authors supplied the pinned real-function formulation.
+Paul Erdős and Ronald L. Graham asked the general density question. Estimates by Erdős, S. W. Graham, Ivić and Pomerance yield a lower limit of one. James Maynard proved the bounded-span prime cluster theorem and records Terence Tao’s independent proof. Wouter van Doorn observed that such clusters give an infinite upper limit for the ratios. The Formal Conjectures authors supplied the pinned real-function formulation of part three.
 
-Previous manuscript commit: `a5da7c425d31889f5321be148c1bd7f1198252be`
+Previous manuscript commit: `c158d2637104c26c4aded5bad178cc6630d7cb52`
 
 ## 中文题名
 
