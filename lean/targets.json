@@ -9,5 +9,34 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-231043-40C9-FactorialDivisorRatiosDenseForMonotoneShifts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f8c74b60e898688513b6c1b88e3ccccf1ac074f9e922b335f4874e12f29f1109",
+      "source": {
+        "revision": "a5da7c425d31889f5321be148c1bd7f1198252be",
+        "path": "README.md",
+        "sha256": "8488e5715369a38df9ca40f11919071f959ede71b9cc551f210b2fa1e798606a",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 9, p. 83, the question beginning “More generally, is it true that”.",
+        "prior_credit": "Erdős and Ronald L. Graham asked the general question. Estimates of Erdős, S. W. Graham, Ivić and Pomerance and of Maynard give the lower and upper limits. The Formal Conjectures authors supplied the pinned real-function formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every sequence $(t_n)$ satisfying the assumptions below, are the values\n$$\nR(n,t_n),\\qquad n=1,2,\\ldots,\n$$\ndense in $(1,\\infty)$? Equivalently, for every such sequence and any real numbers $1<a<b$, must one of its ratios lie in $(a,b)$?",
+          "title": "Erdős Problem 420 (iii) — Density of factorial divisor ratios for nondecreasing shifts bounded by the logarithm",
+          "value": "A checked answer would settle whether density holds for every nondecreasing unbounded integer shift under the logarithmic bound."
+        },
+        "zh": {
+          "statement": "任取满足下列假设的数列 $(t_n)$，这些比值\n$$\nR(n,t_n),\\qquad n=1,2,\\ldots,\n$$\n是否在 $(1,\\infty)$ 中稠密？也就是说，对每个这样的数列及任意实数 $1<a<b$，是否至少有一个比值落在 $(a,b)$ 中？",
+          "title": "Erdős 问题 420（三）阶乘约数个数之比在不超过对数的非递减平移下的稠密性",
+          "value": "形式化答案将确定，稠密性是否对每个受对数控制、非递减且趋于无穷的整数平移成立。"
+        }
+      }
+    }
+  }
 }
